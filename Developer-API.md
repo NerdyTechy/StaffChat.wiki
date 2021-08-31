@@ -1,5 +1,8 @@
 To make use of the Developer API, simply add the jar file as a dependency (Yes, it's the same one as you use on your server) and create a new event listener, the same way you would with any other Spigot event.
 
+The import you will need is: `import me.nerdytechy.staffchat.api.*;`
+
+
 The events available to use are:
 * `StaffChatMessageSent`
 * `AdminChatMessageSent`
