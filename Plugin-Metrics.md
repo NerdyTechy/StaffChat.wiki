@@ -1,0 +1,4 @@
+This plugin uses bStats to track how many servers are using the plugin at any one time. These stats are completely anonymous and untraceable as well as having near to no affect on the servers performance. It would be much appreciated if you could leave these analytics on as it helps me to improve my plugins, however the choice is entirely yours. If you would like to opt out, follow the installation guide as normal, then once the server has started again, go to your server file manager, head into the **/plugins/bStats** directory, open the **config.yml** and set enabled to false.
+
+## Metrics Graph
+![Metrics Graph](https://bstats.org/signatures/bukkit/Staff-Chat.svg)
